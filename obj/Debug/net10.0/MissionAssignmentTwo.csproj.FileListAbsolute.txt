@@ -1,0 +1,14 @@
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.AssemblyInfoInputs.cache
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.AssemblyInfo.cs
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.csproj.CoreCompileInputs.cache
+/Users/kathryn/RiderProjects/ConsoleApp4/bin/Debug/net10.0/MissionAssignmentTwo
+/Users/kathryn/RiderProjects/ConsoleApp4/bin/Debug/net10.0/MissionAssignmentTwo.deps.json
+/Users/kathryn/RiderProjects/ConsoleApp4/bin/Debug/net10.0/MissionAssignmentTwo.runtimeconfig.json
+/Users/kathryn/RiderProjects/ConsoleApp4/bin/Debug/net10.0/MissionAssignmentTwo.dll
+/Users/kathryn/RiderProjects/ConsoleApp4/bin/Debug/net10.0/MissionAssignmentTwo.pdb
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.dll
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/refint/MissionAssignmentTwo.dll
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.pdb
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.genruntimeconfig.cache
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/ref/MissionAssignmentTwo.dll
