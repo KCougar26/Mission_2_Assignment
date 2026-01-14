@@ -12,3 +12,4 @@
 /Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.pdb
 /Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.genruntimeconfig.cache
 /Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/ref/MissionAssignmentTwo.dll
+/Users/kathryn/RiderProjects/ConsoleApp4/obj/Debug/net10.0/MissionAssignmentTwo.sourcelink.json
