@@ -19,7 +19,7 @@ namespace MissionAssignmentTwo
             //initialize the second class
             DiceSimulator ds = new DiceSimulator();
             
-            //call the SimulatorRolls method and store the array of results
+            //call the SimulatorRolls method and store the array of results.
             int[] rollResults = ds.SimulatorRolls(numRolls);
             
             //print results
